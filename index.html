@@ -1,0 +1,1398 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ArtKim</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <nav
+      class="navbar navbar-expand-lg navbar-dark bg-black position-fixed w-100"
+    >
+      <div class="container-fluid">
+        <a class="navbar-brand" href="#">ArtKim Gallery</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNavDropdown"
+          aria-controls="navbarNavDropdown"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNavDropdown">
+          <ul class="navbar-nav">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="#">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#main">Gallery</a>
+            </li>
+            <li class="nav-item dropdown">
+              <a
+                class="nav-link dropdown-toggle"
+                href="#"
+                role="button"
+                data-bs-toggle="dropdown"
+                aria-expanded="false"
+              >
+                Categories
+              </a>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="#main">Painting</a></li>
+                <li>
+                  <a class="dropdown-item" href="#sculpture">Sculpture</a>
+                </li>
+                <li>
+                  <a class="dropdown-item" href="#architecture">Architecture</a>
+                </li>
+              </ul>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#aboutUs">About</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#contactUs">Contact</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <header
+      class="hero-section text-white d-flex align-items-center"
+      style="
+        background-image: url(&quot;images/62fe805f827b408e3ebf0233_image-bg-hero-v1-museum-template.webp&quot;);
+        background-size: cover;
+        background-position: center;
+        min-height: 100vh;
+      "
+    >
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-6 col-md-9 text-start">
+            <div class="tagline">
+              <h1 class="display-4 fw-bold">
+                Mastery in Every Frame, Form, and Structure
+              </h1>
+              <p class="lead my-4">
+                Explore paintings, sculptures, and architectural masterpieces
+                with ArtKim. Step into our gallery and experience art beyond the
+                canvas.
+              </p>
+              <div class="d-flex gap-3">
+                <button
+                  type="button"
+                  class="btn btn-primary"
+                  onclick="location.href = '#main'"
+                >
+                  Explore Gallery
+                </button>
+                <button
+                  type="button"
+                  class="btn btn-outline-light"
+                  onclick="location.href = '#aboutUs'"
+                >
+                  Learn More
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <section id="gallery-transition" class="gallery py-5">
+      <div class="container">
+        <div class="row align-items-center g-4 text-center text-lg-start">
+          <div class="col-12 col-lg-6">
+            <h1 class="fw-bold mb-5">
+              Welcome to ArtKim Gallery: Where Vision Meets Creation
+            </h1>
+            <p class="lead mb-4 fs-6">
+              At <strong>ArtKim Gallery</strong>, we connect
+              <strong>creators</strong> with
+              <strong>art enthusiasts</strong> through the full spectrum of
+              human design. Showcasing <strong>expressive canvases</strong>,
+              <strong>three-dimensional sculptures</strong>, and
+              <strong>iconic architecture</strong>, our gallery is a
+              <strong>sanctuary</strong> where
+              <strong>historical heritage</strong> meets
+              <strong>cutting-edge creative expression</strong>.
+            </p>
+            <a href="#" class="text-dark text-decoration-none fw-semibold">
+              More Details &rarr;
+            </a>
+          </div>
+
+          <div class="col-12 col-lg-6">
+            <img
+              src="images/1.jpg"
+              alt="ArtKim Gallery Exhibition"
+              class="img-fluid rounded shadow-sm"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="categories-container py-4" id="categories">
+      <div class="container">
+        <div class="text-collections mb-2">
+          <h3>Categories</h3>
+        </div>
+        <p class="mb-4 text-secondary" style="font-size: 14px">
+          <strong>Paintings</strong> convey emotion through vibrant colors on
+          canvas, <strong>Sculpture</strong> transforms raw materials into
+          tactile three-dimensional forms, and
+          <strong>Architecture</strong> merges functional design with
+          breathtaking structural art.
+        </p>
+
+        <div class="row g-4 justify-content-center">
+          <div class="col-12 col-md-6 col-lg-4">
+            <div
+              class="category-card position-relative rounded-4 overflow-hidden shadow"
+            >
+              <img
+                src="https://wallpaper-house.com/data/out/12/wallpaper2you_533448.jpg"
+                class="w-100 d-block category-img"
+                alt="Paintings"
+                style="filter: brightness(0.5)"
+              />
+
+              <div
+                class="category-caption text-center text-white position-absolute start-50 top-50 translate-middle w-100 px-3"
+              >
+                <h5 class="fw-bold">Paintings</h5>
+                <p class="mb-3 small">Canvas, pigments, strokes.</p>
+                <a href="#main" class="btn btn-primary btn-sm px-4">View</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-md-6 col-lg-4">
+            <div
+              class="category-card position-relative rounded-4 overflow-hidden shadow"
+            >
+              <img
+                src="images/piete.webp"
+                class="w-100 d-block category-img"
+                alt="Sculpture"
+                style="filter: brightness(0.5)"
+              />
+              <div
+                class="category-caption text-center text-white position-absolute start-50 top-50 translate-middle w-100 px-3"
+              >
+                <h5 class="fw-bold">Sculpture</h5>
+                <p class="mb-3 small">Volume, texture, dimension.</p>
+                <a href="#sculpture" class="btn btn-primary btn-sm px-4"
+                  >View</a
+                >
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-md-6 col-lg-4">
+            <div
+              class="category-card position-relative rounded-4 overflow-hidden shadow"
+            >
+              <img
+                src="images/brooklyn.jpeg"
+                class="w-100 d-block category-img"
+                alt="Architecture"
+                style="filter: brightness(0.5)"
+              />
+              <div
+                class="category-caption text-center text-white position-absolute start-50 top-50 translate-middle w-100 px-3"
+              >
+                <h5 class="fw-bold">Architecture</h5>
+                <p class="mb-3 small">Structure, space, form.</p>
+                <a href="#architecture" class="btn btn-primary btn-sm px-4"
+                  >View</a
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <main class="py-5" id="main">
+      <div class="container">
+        <div class="text-collections">
+          <h3>Collections</h3>
+          <a href="#">View All Collections &rarr;</a>
+        </div>
+        <p style="font-size: 14px">
+          Explore the visual journey of <strong>ArtKim</strong>. From timeless
+          classics to bold modern expressions, discover the stories hidden
+          within every canvas.
+        </p>
+
+        <div class="row g-4 justify-content-center">
+          <div class="col-12 col-md-6 col-lg-3">
+            <div class="card h-100">
+              <img
+                src="https://wallpaper-house.com/data/out/12/wallpaper2you_533448.jpg"
+                class="card-img-top"
+                alt="Starry Night"
+              />
+              <div class="card-body d-flex flex-column">
+                <h5 class="card-title">Starry Night</h5>
+                <p><i>- Vincent Van Gogh</i></p>
+                <p class="card-text">
+                  A swirling vision of cosmic energy and raw emotion, bridging a
+                  turbulent sky with the peaceful world below.
+                </p>
+                <button
+                  type="button"
+                  class="btn btn-primary mt-auto"
+                  data-bs-toggle="modal"
+                  data-bs-target="#modalStarryNight"
+                >
+                  View Details
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-md-6 col-lg-3">
+            <div class="card h-100">
+              <img
+                src="https://www.artchive.com/wp-content/uploads/2023/04/Irises-VAN-GOGH-Vincent-1889-2.jpg"
+                class="card-img-top"
+                alt="Irises"
+              />
+              <div class="card-body d-flex flex-column">
+                <h5 class="card-title">Irises</h5>
+                <p><i>- Vincent Van Gogh</i></p>
+                <p class="card-text">
+                  Capturing vibrant vitality and quiet resilience through bold,
+                  Japanese-inspired lines and vivid contrast.
+                </p>
+                <button
+                  type="button"
+                  class="btn btn-primary mt-auto"
+                  data-bs-toggle="modal"
+                  data-bs-target="#modalIrises"
+                >
+                  View Details
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-md-6 col-lg-3">
+            <div class="card h-100">
+              <img
+                src="https://www.vangoghgallery.com/painting/img/potato_full.jpg"
+                class="card-img-top"
+                alt="The Potato Eaters"
+              />
+              <div class="card-body d-flex flex-column">
+                <h5 class="card-title">The Potato Eaters</h5>
+                <p><i>- Vincent Van Gogh</i></p>
+                <p class="card-text">
+                  A raw and earthy depiction of peasant life, where awkward
+                  forms and harsh lamplight heighten the scene's emotional
+                  authenticity.
+                </p>
+                <button
+                  type="button"
+                  class="btn btn-primary mt-auto"
+                  data-bs-toggle="modal"
+                  data-bs-target="#modalPotatoEaters"
+                >
+                  View Details
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-md-6 col-lg-3">
+            <div class="card h-100">
+              <img
+                src="images/cafe.jpeg"
+                class="card-img-top"
+                alt="The Night Cafe"
+              />
+              <div class="card-body d-flex flex-column">
+                <h5 class="card-title">The Night Cafe</h5>
+                <p><i>- Vincent Van Gogh</i></p>
+                <p class="card-text">
+                  A claustrophobic vision of isolation, using harsh, contrasting
+                  colors and steep perspectives to evoke a tense atmosphere.
+                </p>
+                <button
+                  type="button"
+                  class="btn btn-primary mt-auto"
+                  data-bs-toggle="modal"
+                  data-bs-target="#modalNightCafe"
+                >
+                  View Details
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-md-6 col-lg-3" id="sculpture">
+            <div class="card h-100">
+              <img
+                src="https://tse2.mm.bing.net/th/id/OIP.aYtkvlpM0lDk-f42QzfPBgHaFd?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+                class="card-img-top"
+                alt="Maman"
+              />
+              <div class="card-body d-flex flex-column">
+                <h5 class="card-title">Maman</h5>
+                <p><i>- Louise Bourgeois</i></p>
+                <p class="card-text">
+                  A monumental blend of terror and tenderness, honoring the
+                  mother as a resilient, protective repairer.
+                </p>
+                <button
+                  type="button"
+                  class="btn btn-primary mt-auto"
+                  data-bs-toggle="modal"
+                  data-bs-target="#modalMaman"
+                >
+                  View Details
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-md-6 col-lg-3">
+            <div class="card h-100">
+              <img
+                src="images/cloudGate.webp"
+                class="card-img-top"
+                alt="Cloud Gate"
+              />
+              <div class="card-body d-flex flex-column">
+                <h5 class="card-title">Cloud Gate</h5>
+                <p><i>- Anish Kapoor</i></p>
+                <p class="card-text">
+                  Anish Kapoor’s liquid-mercury-inspired Cloud Gate distorts
+                  urban space into a seamlessly reflective experience.
+                </p>
+                <button
+                  type="button"
+                  class="btn btn-primary mt-auto"
+                  data-bs-toggle="modal"
+                  data-bs-target="#modalCloudGate"
+                >
+                  View Details
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-md-6 col-lg-3">
+            <div class="card h-100">
+              <img
+                src="images/hotSpot.webp"
+                class="card-img-top"
+                alt="Hot Spot"
+              />
+              <div class="card-body d-flex flex-column">
+                <h5 class="card-title">Hot Spot</h5>
+                <p><i>- Mona Hatoum</i></p>
+                <p class="card-text">
+                  Mona Hatoum’s Hot Spot uses a searing red neon globe to
+                  present the entire world as a unified zone of conflict.
+                </p>
+                <button
+                  type="button"
+                  class="btn btn-primary mt-auto"
+                  data-bs-toggle="modal"
+                  data-bs-target="#modalHotSpot"
+                >
+                  View Details
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-md-6 col-lg-3">
+            <div class="card h-100">
+              <img
+                src="images/piete.webp"
+                class="card-img-top"
+                alt="The Pietà"
+              />
+              <div class="card-body d-flex flex-column">
+                <h5 class="card-title">The Pietà</h5>
+                <p><i>- Michelangelo</i></p>
+                <p class="card-text">
+                  A masterwork of youth, perfection, and grief, portraying Mary
+                  holding the crucified Christ with serene, timeless devotion.
+                </p>
+                <button
+                  type="button"
+                  class="btn btn-primary mt-auto"
+                  data-bs-toggle="modal"
+                  data-bs-target="#modalPieta"
+                >
+                  View Details
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-md-6 col-lg-3" id="architecture">
+            <div class="card h-100">
+              <img
+                src="images/Colosseum.jpg"
+                class="card-img-top"
+                alt="The Colosseum"
+              />
+              <div class="card-body d-flex flex-column">
+                <h5 class="card-title">The Colosseum</h5>
+                <p><i>- Roman Empire Architecture</i></p>
+                <p class="card-text">
+                  An iconic oval amphitheater built in ancient Rome to host
+                  grand gladiatorial contests and public spectacles.
+                </p>
+                <button
+                  type="button"
+                  class="btn btn-primary mt-auto"
+                  data-bs-toggle="modal"
+                  data-bs-target="#modalColosseum"
+                >
+                  View Details
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-md-6 col-lg-3">
+            <div class="card h-100">
+              <img
+                src="images/pisa.jpeg"
+                class="card-img-top"
+                alt="Leaning Tower Of Pisa"
+              />
+              <div class="card-body d-flex flex-column">
+                <h5 class="card-title">Leaning Tower Of Pisa</h5>
+                <p><i>- Bonanno Pisano</i></p>
+                <p class="card-text">
+                  A medieval freestanding bell tower in Italy world-famous for
+                  its unintended tilt caused by unstable subsoil foundation.
+                </p>
+                <button
+                  type="button"
+                  class="btn btn-primary mt-auto"
+                  data-bs-toggle="modal"
+                  data-bs-target="#modalPisa"
+                >
+                  View Details
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-md-6 col-lg-3">
+            <div class="card h-100">
+              <img
+                src="images/bigBen.jpg"
+                class="card-img-top"
+                alt="The Big Ben"
+              />
+              <div class="card-body d-flex flex-column">
+                <h5 class="card-title">The Big Ben</h5>
+                <p><i>- Augustus Pugin</i></p>
+                <p class="card-text">
+                  London's iconic Neo-Gothic clock tower, famously known for the
+                  massive Great Bell housed inside its Elizabeth Tower.
+                </p>
+                <button
+                  type="button"
+                  class="btn btn-primary mt-auto"
+                  data-bs-toggle="modal"
+                  data-bs-target="#modalBigBen"
+                >
+                  View Details
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-md-6 col-lg-3">
+            <div class="card h-100">
+              <img
+                src="images/brooklyn.jpeg"
+                class="card-img-top"
+                alt="Brooklyn Bridge"
+              />
+              <div class="card-body d-flex flex-column">
+                <h5 class="card-title">Brooklyn Bridge</h5>
+                <p><i>- John A. Roebling</i></p>
+                <p class="card-text">
+                  A historic hybrid cable-stayed/suspension bridge in New York
+                  City, famous for its stone neo-Gothic arches spanning the East
+                  River.
+                </p>
+                <button
+                  type="button"
+                  class="btn btn-primary mt-auto"
+                  data-bs-toggle="modal"
+                  data-bs-target="#modalBrooklyn"
+                >
+                  View Details
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div
+        class="modal fade"
+        id="modalStarryNight"
+        tabindex="-1"
+        aria-labelledby="modalStarryNightLabel"
+        aria-hidden="true"
+      >
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+          <div class="modal-content">
+            <div class="modal-header">
+              <h5 class="modal-title" id="modalStarryNightLabel">
+                Starry Night — Vincent Van Gogh
+              </h5>
+              <button
+                type="button"
+                class="btn-close"
+                data-bs-dismiss="modal"
+                aria-label="Close"
+              ></button>
+            </div>
+            <div class="modal-body">
+              <div class="row g-4 align-items-center">
+                <div class="col-md-6">
+                  <img
+                    src="https://wallpaper-house.com/data/out/12/wallpaper2you_533448.jpg"
+                    class="img-fluid rounded shadow"
+                    alt="Starry Night"
+                  />
+                </div>
+                <div class="col-md-6">
+                  <span class="badge bg-primary mb-2">Painting</span>
+                  <h6><strong>Artist:</strong> Vincent van Gogh</h6>
+                  <h6><strong>Year:</strong> 1889</h6>
+                  <h6><strong>Medium:</strong> Oil on canvas</h6>
+                  <h6>
+                    <strong>Location:</strong> Museum of Modern Art (MoMA), NYC
+                  </h6>
+                  <p class="mt-3 text-secondary">
+                    Painted from the east-facing window of his asylum room at
+                    Saint-Paul-de-Mausole in Saint-Rémy-de-Provence. It depicts
+                    the view just before sunrise with the addition of an
+                    idealized village.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div
+        class="modal fade"
+        id="modalIrises"
+        tabindex="-1"
+        aria-labelledby="modalIrisesLabel"
+        aria-hidden="true"
+      >
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+          <div class="modal-content">
+            <div class="modal-header">
+              <h5 class="modal-title" id="modalIrisesLabel">
+                Irises — Vincent Van Gogh
+              </h5>
+              <button
+                type="button"
+                class="btn-close"
+                data-bs-dismiss="modal"
+                aria-label="Close"
+              ></button>
+            </div>
+            <div class="modal-body">
+              <div class="row g-4 align-items-center">
+                <div class="col-md-6">
+                  <img
+                    src="https://www.artchive.com/wp-content/uploads/2023/04/Irises-VAN-GOGH-Vincent-1889-2.jpg"
+                    class="img-fluid rounded shadow"
+                    alt="Irises"
+                  />
+                </div>
+                <div class="col-md-6">
+                  <span class="badge bg-primary mb-2">Painting</span>
+                  <h6><strong>Artist:</strong> Vincent van Gogh</h6>
+                  <h6><strong>Year:</strong> 1889</h6>
+                  <h6><strong>Medium:</strong> Oil on canvas</h6>
+                  <h6>
+                    <strong>Location:</strong> J. Paul Getty Museum, Los Angeles
+                  </h6>
+                  <p class="mt-3 text-secondary">
+                    Painted during Van Gogh's stay at the Saint-Paul-de-Mausole
+                    asylum. Influenced by Japanese woodblock prints (Ukiyo-e),
+                    the painting uses strong black outlines, flat areas of
+                    color, and unusual angles.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div
+        class="modal fade"
+        id="modalPotatoEaters"
+        tabindex="-1"
+        aria-labelledby="modalPotatoEatersLabel"
+        aria-hidden="true"
+      >
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+          <div class="modal-content">
+            <div class="modal-header">
+              <h5 class="modal-title" id="modalPotatoEatersLabel">
+                The Potato Eaters — Vincent Van Gogh
+              </h5>
+              <button
+                type="button"
+                class="btn-close"
+                data-bs-dismiss="modal"
+                aria-label="Close"
+              ></button>
+            </div>
+            <div class="modal-body">
+              <div class="row g-4 align-items-center">
+                <div class="col-md-6">
+                  <img
+                    src="https://www.vangoghgallery.com/painting/img/potato_full.jpg"
+                    class="img-fluid rounded shadow"
+                    alt="The Potato Eaters"
+                  />
+                </div>
+                <div class="col-md-6">
+                  <span class="badge bg-primary mb-2">Painting</span>
+                  <h6><strong>Artist:</strong> Vincent van Gogh</h6>
+                  <h6><strong>Year:</strong> 1885</h6>
+                  <h6><strong>Medium:</strong> Oil on canvas</h6>
+                  <h6><strong>Location:</strong> Van Gogh Museum, Amsterdam</h6>
+                  <p class="mt-3 text-secondary">
+                    Considered one of Van Gogh's early masterpieces. He aimed to
+                    portray peasants as they really were, intentionally choosing
+                    coarse models with rough hands to emphasize their hard
+                    manual labor.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div
+        class="modal fade"
+        id="modalNightCafe"
+        tabindex="-1"
+        aria-labelledby="modalNightCafeLabel"
+        aria-hidden="true"
+      >
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+          <div class="modal-content">
+            <div class="modal-header">
+              <h5 class="modal-title" id="modalNightCafeLabel">
+                The Night Cafe — Vincent Van Gogh
+              </h5>
+              <button
+                type="button"
+                class="btn-close"
+                data-bs-dismiss="modal"
+                aria-label="Close"
+              ></button>
+            </div>
+            <div class="modal-body">
+              <div class="row g-4 align-items-center">
+                <div class="col-md-6">
+                  <img
+                    src="images/cafe.jpeg"
+                    class="img-fluid rounded shadow"
+                    alt="The Night Cafe"
+                  />
+                </div>
+                <div class="col-md-6">
+                  <span class="badge bg-primary mb-2">Painting</span>
+                  <h6><strong>Artist:</strong> Vincent van Gogh</h6>
+                  <h6><strong>Year:</strong> 1888</h6>
+                  <h6><strong>Medium:</strong> Oil on canvas</h6>
+                  <h6>
+                    <strong>Location:</strong> Yale University Art Gallery
+                  </h6>
+                  <p class="mt-3 text-secondary">
+                    The interior depicted is the Café de la Gare in Arles. Van
+                    Gogh used jarring contrasts of red, yellow, and green to
+                    express human passions and emotional distress in a
+                    late-night setting.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div
+        class="modal fade"
+        id="modalMaman"
+        tabindex="-1"
+        aria-labelledby="modalMamanLabel"
+        aria-hidden="true"
+      >
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+          <div class="modal-content">
+            <div class="modal-header">
+              <h5 class="modal-title" id="modalMamanLabel">
+                Maman — Louise Bourgeois
+              </h5>
+              <button
+                type="button"
+                class="btn-close"
+                data-bs-dismiss="modal"
+                aria-label="Close"
+              ></button>
+            </div>
+            <div class="modal-body">
+              <div class="row g-4 align-items-center">
+                <div class="col-md-6">
+                  <img
+                    src="images/Maman.webp"
+                    class="img-fluid rounded shadow"
+                    alt="Maman"
+                  />
+                </div>
+                <div class="col-md-6">
+                  <span class="badge bg-secondary mb-2">Sculpture</span>
+                  <h6><strong>Artist:</strong> Louise Bourgeois</h6>
+                  <h6><strong>Year:</strong> 1999</h6>
+                  <h6>
+                    <strong>Medium:</strong> Bronze, stainless steel, marble
+                  </h6>
+                  <h6><strong>Height:</strong> Over 30 ft (9.1 m)</h6>
+                  <p class="mt-3 text-secondary">
+                    A colossal spider sculpture carrying a sac containing 32
+                    marble eggs. It serves as an ode to Bourgeois' mother, who
+                    worked as a tapestry weaver and repairer.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div
+        class="modal fade"
+        id="modalCloudGate"
+        tabindex="-1"
+        aria-labelledby="modalCloudGateLabel"
+        aria-hidden="true"
+      >
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+          <div class="modal-content">
+            <div class="modal-header">
+              <h5 class="modal-title" id="modalCloudGateLabel">
+                Cloud Gate — Anish Kapoor
+              </h5>
+              <button
+                type="button"
+                class="btn-close"
+                data-bs-dismiss="modal"
+                aria-label="Close"
+              ></button>
+            </div>
+            <div class="modal-body">
+              <div class="row g-4 align-items-center">
+                <div class="col-md-6">
+                  <img
+                    src="images/cloudGate.webp"
+                    class="img-fluid rounded shadow"
+                    alt="Cloud Gate"
+                  />
+                </div>
+                <div class="col-md-6">
+                  <span class="badge bg-secondary mb-2">Sculpture</span>
+                  <h6><strong>Artist:</strong> Anish Kapoor</h6>
+                  <h6><strong>Year:</strong> 2006</h6>
+                  <h6><strong>Medium:</strong> Stainless steel</h6>
+                  <h6><strong>Location:</strong> Millennium Park, Chicago</h6>
+                  <p class="mt-3 text-secondary">
+                    Nicknamed "The Bean" due to its shape, its highly polished
+                    surface reflects and distorts the Chicago skyline and
+                    visitors walking underneath its 12-foot arch.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div
+        class="modal fade"
+        id="modalHotSpot"
+        tabindex="-1"
+        aria-labelledby="modalHotSpotLabel"
+        aria-hidden="true"
+      >
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+          <div class="modal-content">
+            <div class="modal-header">
+              <h5 class="modal-title" id="modalHotSpotLabel">
+                Hot Spot — Mona Hatoum
+              </h5>
+              <button
+                type="button"
+                class="btn-close"
+                data-bs-dismiss="modal"
+                aria-label="Close"
+              ></button>
+            </div>
+            <div class="modal-body">
+              <div class="row g-4 align-items-center">
+                <div class="col-md-6">
+                  <img
+                    src="images/hotSpot.webp"
+                    class="img-fluid rounded shadow"
+                    alt="Hot Spot"
+                  />
+                </div>
+                <div class="col-md-6">
+                  <span class="badge bg-secondary mb-2">Sculpture</span>
+                  <h6><strong>Artist:</strong> Mona Hatoum</h6>
+                  <h6><strong>Year:</strong> 2006</h6>
+                  <h6><strong>Medium:</strong> Stainless steel & neon tube</h6>
+                  <h6>
+                    <strong>Theme:</strong> Political conflict & global borders
+                  </h6>
+                  <p class="mt-3 text-secondary">
+                    A globe-shaped cage outlines the world's continents in
+                    buzzing red neon light, symbolizing global political unrest
+                    and non-localized conflict.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div
+        class="modal fade"
+        id="modalPieta"
+        tabindex="-1"
+        aria-labelledby="modalPietaLabel"
+        aria-hidden="true"
+      >
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+          <div class="modal-content">
+            <div class="modal-header">
+              <h5 class="modal-title" id="modalPietaLabel">
+                The Pietà — Michelangelo
+              </h5>
+              <button
+                type="button"
+                class="btn-close"
+                data-bs-dismiss="modal"
+                aria-label="Close"
+              ></button>
+            </div>
+            <div class="modal-body">
+              <div class="row g-4 align-items-center">
+                <div class="col-md-6">
+                  <img
+                    src="images/piete.webp"
+                    class="img-fluid rounded shadow"
+                    alt="The Pietà"
+                  />
+                </div>
+                <div class="col-md-6">
+                  <span class="badge bg-secondary mb-2">Sculpture</span>
+                  <h6><strong>Artist:</strong> Michelangelo Buonarroti</h6>
+                  <h6><strong>Year:</strong> 1499</h6>
+                  <h6><strong>Medium:</strong> Carrara marble</h6>
+                  <h6>
+                    <strong>Location:</strong> St. Peter's Basilica, Vatican
+                    City
+                  </h6>
+                  <p class="mt-3 text-secondary">
+                    Carved when Michelangelo was just 24 years old. It depicts
+                    the body of Jesus on the lap of his mother Mary after the
+                    Crucifixion, balancing Renaissance ideals of classical
+                    beauty and naturalism.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div
+        class="modal fade"
+        id="modalColosseum"
+        tabindex="-1"
+        aria-labelledby="modalColosseumLabel"
+        aria-hidden="true"
+      >
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+          <div class="modal-content">
+            <div class="modal-header">
+              <h5 class="modal-title" id="modalColosseumLabel">
+                The Colosseum
+              </h5>
+              <button
+                type="button"
+                class="btn-close"
+                data-bs-dismiss="modal"
+                aria-label="Close"
+              ></button>
+            </div>
+            <div class="modal-body">
+              <div class="row g-4 align-items-center">
+                <div class="col-md-6">
+                  <img
+                    src="images/Colosseum.jpg"
+                    class="img-fluid rounded shadow"
+                    alt="The Colosseum"
+                  />
+                </div>
+                <div class="col-md-6">
+                  <span class="badge bg-dark mb-2">Architecture</span>
+                  <h6><strong>Constructed:</strong> 70–80 AD</h6>
+                  <h6><strong>Location:</strong> Rome, Italy</h6>
+                  <h6><strong>Structure:</strong> Oval Amphitheater</h6>
+                  <h6><strong>Capacity:</strong> 50,000–80,000 spectators</h6>
+                  <p class="mt-3 text-secondary">
+                    The largest ancient amphitheater ever built. Constructed
+                    under Emperor Vespasian and completed under Titus, it
+                    remains an iconic landmark of Roman engineering and
+                    architecture.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div
+        class="modal fade"
+        id="modalPisa"
+        tabindex="-1"
+        aria-labelledby="modalPisaLabel"
+        aria-hidden="true"
+      >
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+          <div class="modal-content">
+            <div class="modal-header">
+              <h5 class="modal-title" id="modalPisaLabel">
+                Leaning Tower Of Pisa
+              </h5>
+              <button
+                type="button"
+                class="btn-close"
+                data-bs-dismiss="modal"
+                aria-label="Close"
+              ></button>
+            </div>
+            <div class="modal-body">
+              <div class="row g-4 align-items-center">
+                <div class="col-md-6">
+                  <img
+                    src="images/pisa.jpeg"
+                    class="img-fluid rounded shadow"
+                    alt="Leaning Tower Of Pisa"
+                  />
+                </div>
+                <div class="col-md-6">
+                  <span class="badge bg-dark mb-2">Architecture</span>
+                  <h6>
+                    <strong>Architects:</strong> Bonanno Pisano & Gherardo din
+                    Gherardo
+                  </h6>
+                  <h6><strong>Year Completed:</strong> 1372</h6>
+                  <h6><strong>Location:</strong> Pisa, Italy</h6>
+                  <h6><strong>Height:</strong> 55.86 m (183.27 ft)</h6>
+                  <p class="mt-3 text-secondary">
+                    The freestanding bell tower of Pisa Cathedral became
+                    world-famous due to its 3.97-degree tilt, caused by a soft
+                    foundation that proved too weak to support the structure's
+                    weight.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div
+        class="modal fade"
+        id="modalBigBen"
+        tabindex="-1"
+        aria-labelledby="modalBigBenLabel"
+        aria-hidden="true"
+      >
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+          <div class="modal-content">
+            <div class="modal-header">
+              <h5 class="modal-title" id="modalBigBenLabel">The Big Ben</h5>
+              <button
+                type="button"
+                class="btn-close"
+                data-bs-dismiss="modal"
+                aria-label="Close"
+              ></button>
+            </div>
+            <div class="modal-body">
+              <div class="row g-4 align-items-center">
+                <div class="col-md-6">
+                  <img
+                    src="images/bigBen.jpg"
+                    class="img-fluid rounded shadow"
+                    alt="The Big Ben"
+                  />
+                </div>
+                <div class="col-md-6">
+                  <span class="badge bg-dark mb-2">Architecture</span>
+                  <h6><strong>Architect:</strong> Augustus Pugin</h6>
+                  <h6><strong>Year Completed:</strong> 1859</h6>
+                  <h6><strong>Location:</strong> London, United Kingdom</h6>
+                  <h6><strong>Style:</strong> Neo-Gothic</h6>
+                  <p class="mt-3 text-secondary">
+                    Officially named the Elizabeth Tower, this landmark clock
+                    tower sits at the north end of the Houses of Parliament and
+                    is renowned for its immense four-faced chiming clock.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div
+        class="modal fade"
+        id="modalBrooklyn"
+        tabindex="-1"
+        aria-labelledby="modalBrooklynLabel"
+        aria-hidden="true"
+      >
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+          <div class="modal-content">
+            <div class="modal-header">
+              <h5 class="modal-title" id="modalBrooklynLabel">
+                Brooklyn Bridge
+              </h5>
+              <button
+                type="button"
+                class="btn-close"
+                data-bs-dismiss="modal"
+                aria-label="Close"
+              ></button>
+            </div>
+            <div class="modal-body">
+              <div class="row g-4 align-items-center">
+                <div class="col-md-6">
+                  <img
+                    src="images/brooklyn.jpeg"
+                    class="img-fluid rounded shadow"
+                    alt="Brooklyn Bridge"
+                  />
+                </div>
+                <div class="col-md-6">
+                  <span class="badge bg-dark mb-2">Architecture</span>
+                  <h6><strong>Designer:</strong> John A. Roebling</h6>
+                  <h6><strong>Opened:</strong> May 24, 1883</h6>
+                  <h6><strong>Location:</strong> New York City, USA</h6>
+                  <h6>
+                    <strong>Type:</strong> Hybrid cable-stayed / suspension
+                    bridge
+                  </h6>
+                  <p class="mt-3 text-secondary">
+                    Spanning the East River between Manhattan and Brooklyn, it
+                    was the first fixed crossing over the river and the world's
+                    longest suspension bridge at the time of its opening.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <section class="card-info">
+      <div class="row g-3 justify-content-center">
+        <div class="col-12 col-sm-6 col-md-3">
+          <div
+            class="card h-100 border-0 shadow-sm rounded-4 p-2 transition-all mx-auto"
+            style="max-width: 50rem"
+          >
+            <div class="card-body d-flex flex-column">
+              <div class="d-flex align-items-center gap-2 mb-2">
+                <div
+                  class="p-2 rounded-3 bg-primary bg-opacity-10 text-primary d-inline-flex align-items-center justify-content-center"
+                >
+                  <i class="bi bi-palette-fill fs-6"></i>
+                </div>
+                <div>
+                  <span
+                    class="text-uppercase text-muted fw-semibold d-block"
+                    style="font-size: 10px; letter-spacing: 0.08em"
+                    >Medium</span
+                  >
+                  <h6 class="mb-0 fw-bold fs-6">Paintings</h6>
+                </div>
+              </div>
+              <h5 class="card-title fs-6 fw-semibold mb-1">Color & Canvas</h5>
+              <p
+                class="card-text text-secondary small mb-0"
+                style="font-size: 13px"
+              >
+                Vibrant pigments, delicate brushstrokes, and emotional
+                expressions captured on classic canvas.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-sm-6 col-md-3">
+          <div
+            class="card h-100 border-0 shadow-sm rounded-4 p-2 transition-all mx-auto"
+            style="max-width: 50rem"
+          >
+            <div class="card-body d-flex flex-column">
+              <div class="d-flex align-items-center gap-2 mb-2">
+                <div
+                  class="p-2 rounded-3 bg-primary bg-opacity-10 text-primary d-inline-flex align-items-center justify-content-center"
+                >
+                  <i class="bi bi-box-seam-fill fs-6"></i>
+                </div>
+                <div>
+                  <span
+                    class="text-uppercase text-muted fw-semibold d-block"
+                    style="font-size: 10px; letter-spacing: 0.08em"
+                    >Medium</span
+                  >
+                  <h6 class="mb-0 fw-bold fs-6">Sculpture</h6>
+                </div>
+              </div>
+              <h5 class="card-title fs-6 fw-semibold mb-1">Form & Texture</h5>
+              <p
+                class="card-text text-secondary small mb-0"
+                style="font-size: 13px"
+              >
+                Three-dimensional masterworks transforming raw stone, metal, and
+                clay into tactile presence.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-sm-6 col-md-3">
+          <div
+            class="card h-100 border-0 shadow-sm rounded-4 p-2 transition-all mx-auto"
+            style="max-width: 50rem"
+          >
+            <div class="card-body d-flex flex-column">
+              <div class="d-flex align-items-center gap-2 mb-2">
+                <div
+                  class="p-2 rounded-3 bg-primary bg-opacity-10 text-primary d-inline-flex align-items-center justify-content-center"
+                >
+                  <i class="bi bi-building-fill fs-6"></i>
+                </div>
+                <div>
+                  <span
+                    class="text-uppercase text-muted fw-semibold d-block"
+                    style="font-size: 10px; letter-spacing: 0.08em"
+                    >Medium</span
+                  >
+                  <h6 class="mb-0 fw-bold fs-6">Architecture</h6>
+                </div>
+              </div>
+              <h5 class="card-title fs-6 fw-semibold mb-1">
+                Structure & Space
+              </h5>
+              <p
+                class="card-text text-secondary small mb-0"
+                style="font-size: 13px"
+              >
+                Iconic structural designs that merge functional engineering with
+                breathtaking artistic vision.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section
+      class="hero-section text-white d-flex align-items-center"
+      style="
+        background-image: url(images/aboutusPic.jpg);
+        background-size: cover;
+        background-position: center;
+        min-height: 105vh;
+      "
+      id="aboutUs"
+    >
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-6 col-md-9 text-start">
+            <div class="tagline">
+              <h1 class="display-4 fw-bold">What is our Story</h1>
+              <p class="lead my-4">
+                Founded on the belief that art transcends a single medium,
+                <strong>ArtKim</strong> connects global enthusiasts with
+                paintings, sculptures, and monumental architecture. By combining
+                <strong>virtual walkthroughs</strong>, curated spotlights, and
+                collector inquiries, we bridge heritage with modern design.
+                Together, we transform digital space into an immersive visual
+                dialogue where every creation tells a story.
+              </p>
+              <div class="d-flex gap-3">
+                <button
+                  type="button"
+                  class="btn btn-primary"
+                  onclick="location.href = '#contactUs'"
+                >
+                  Contact Us
+                </button>
+                <button type="button" class="btn btn-outline-light">
+                  Learn More
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section
+      class="contact-section d-flex align-items-center min-vh-100 py-5"
+      id="contactUs"
+    >
+      <div class="container">
+        <div
+          class="row g-0 rounded-4 overflow-hidden shadow-lg border border-light-subtle bg-white"
+        >
+          <div
+            class="col-lg-5 d-none d-lg-block position-relative visual-banner"
+          >
+            <img
+              src="images/62fe805f827b408e3ebf0233_image-bg-hero-v1-museum-template.webp"
+              alt="Art Gallery Showcase"
+              class="w-100 h-100 object-fit-cover"
+            />
+            <div
+              class="banner-overlay p-4 d-flex flex-column justify-content-end text-white"
+            >
+              <span
+                class="badge bg-white text-dark align-self-start mb-2 rounded-pill px-3 py-2 fw-semibold"
+                >ArtKim Form</span
+              >
+              <h3 class="fw-bold mb-1">Inquire About Works</h3>
+              <p class="small text-white-50 mb-0">
+                Connect with our curatorial team regarding paintings,
+                sculptures, or architecture.
+              </p>
+            </div>
+          </div>
+
+          <div
+            class="col-lg-7 p-4 p-md-5 d-flex flex-column justify-content-center"
+          >
+            <h2 class="fw-bold mb-1 text-dark">Get in Touch</h2>
+            <p class="text-secondary mb-4">
+              Send us a message and we'll respond within 24 hours.
+            </p>
+
+            <form>
+              <div class="mb-4">
+                <label
+                  for="emailInput"
+                  class="form-label text-uppercase fw-semibold tracking-wide text-secondary form-label-sm"
+                  >Email Address</label
+                >
+                <input
+                  type="email"
+                  class="form-control form-control-lg custom-input"
+                  id="emailInput"
+                  placeholder="name@example.com"
+                  required
+                />
+              </div>
+
+              <div class="mb-4">
+                <label
+                  for="messageInput"
+                  class="form-label text-uppercase fw-semibold tracking-wide text-secondary form-label-sm"
+                  >Message</label
+                >
+                <textarea
+                  class="form-control custom-input"
+                  id="messageInput"
+                  rows="4"
+                  placeholder="Tell us about the piece or project you're interested in..."
+                  required
+                ></textarea>
+              </div>
+
+              <button
+                type="submit"
+                class="btn btn-dark btn-lg w-100 fw-semibold rounded-3 py-3 hover-lift"
+              >
+                Send Message
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer
+      class="bg-dark text-white-50 text-center py-3 border-top border-secondary footer-section"
+    >
+      <div class="container">
+        <p class="mb-1 fw-semibold text-white">2 IT - A, BSIT</p>
+        <p class="mb-0 small">
+          &copy; 2026 Charles Kim Ampeloquio. All Rights Reserved.
+        </p>
+      </div>
+    </footer>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>
